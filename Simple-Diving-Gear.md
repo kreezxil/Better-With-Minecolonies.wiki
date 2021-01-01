@@ -1,0 +1,1 @@
+If Simple Diving gear is installed, this fixes the recipe where the diving helmet is/was missing by using a 3x3 pattern of obsidian around a glass pane.
