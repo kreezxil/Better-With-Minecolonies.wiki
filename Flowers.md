@@ -3,7 +3,7 @@ I created crafting recipes for all the flowers in Minecraft.
 * Azure Bluet
 * Blue Orchid
 * Cornflower
-* Dandedlion
+* Dandelion
 * Lilac
 * Lily of the Valley
 * Orange Tulip
