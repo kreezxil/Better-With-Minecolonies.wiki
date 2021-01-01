@@ -1,0 +1,1 @@
+I added the recipe that if you place a sapling in a furnace it will become a torch.
