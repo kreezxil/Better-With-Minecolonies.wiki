@@ -1,0 +1,1 @@
+* turn a 1x3 column of white wool carpet into 2 blocks of wool
