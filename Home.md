@@ -1,8 +1,8 @@
 Welcome to the Better-With-Minecolonies wiki!
 
-The mod adds a bunch of recipes to allow some early builds of some schematics in Minecolonies to be built in a timely manner.
+The mod adds recipes to allow some early builds of some schematics in Minecolonies to be built on time.
 
-For example the dark oak schematics require prismarine to upgrade to level 2, prismarine as you know is early middle-game, well after you've gotten diamond gear.
+For example, the dark oak schematics require prismarine to upgrade to level 2, prismarine, as you know, is early middle-game, well after you've gotten diamond gear.
 
 The wiki is divided into the same categories as the data pack structure that provides the alternative recipes.
 
