@@ -1,0 +1,1 @@
+Adds a recipe for each of the carpet colors when 8 colored carpet surrounds a water bucket, you will get 8 white carpets in return.
